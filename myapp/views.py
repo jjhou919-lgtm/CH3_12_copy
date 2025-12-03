@@ -7,7 +7,7 @@ from django.forms.models import model_to_dict
 # ORM語法
 
 def test(request):
-    return HttpResponse("Hello World!")
+    return HttpResponse("Hello World!!!!!!")
 
 def search_list(request):
     if 'cName'in request.GET:
